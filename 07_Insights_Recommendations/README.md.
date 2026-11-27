@@ -1,0 +1,75 @@
+# Netflix Data Analytics Project
+## Business Insights & Recommendations
+
+### 1. Project Overview
+This project analyses Netflix customer data to understand customer behaviour, subscription patterns, content preferences, revenue performance and user engagement.
+
+The analysis was performed using Excel, SQL, Python and Power BI.
+
+### 2. Key Business Insights
+
+**1. Customer Overview**
+- Total customers: 1,466
+- Active customers: 1,076
+- The dashboard also shows 297 customers and 214 active customers in the second report view.
+- Active customers represent approximately 73.4% of the overall customer base in the first report view.
+
+**2. Content Preferences**
+- TV Shows account for 551 active customers (51.21%).
+- Movies account for 525 active customers (48.79%).
+- Thriller and Drama are among the most popular genres.
+- Unknown genre records have the lowest representation.
+
+**3. Age Group Analysis**
+- Customers aged 51+ represent the largest age group.
+- The 36–50 age group is the second largest.
+- The 18–25 age group has the lowest customer count.
+
+**4. Subscription Analysis**
+- Standard subscription has the highest customer count.
+- Basic subscription is the second most popular.
+- Premium subscription has the lowest customer count.
+
+**5. Account Status Analysis**
+- Active: 214 customers (72.05%)
+- Cancelled: 45 customers (15.15%)
+- Paused: 38 customers (12.79%)
+
+**6. Revenue and Engagement**
+- Total revenue displayed: 9M in the first report view and 2M in the second.
+- Average watch hours: approximately 42 hours.
+- Average customer rating: approximately 3.7.
+- Average session duration: approximately 15–16.
+
+### 3. Business Recommendations
+
+**1. Improve Customer Retention**
+Focus on understanding why customers cancel or pause subscriptions. Introduce personalised offers and engagement campaigns to encourage continued subscriptions.
+
+**2. Focus on Popular Content**
+Invest in popular genres such as Thriller and Drama while exploring opportunities to improve engagement with less popular genres.
+
+**3. Strengthen Subscription Strategies**
+Promote Standard and Premium plans through targeted campaigns and communicate the additional benefits of higher-tier subscriptions.
+
+**4. Improve Customer Engagement**
+Use viewing patterns and session duration to recommend relevant content and improve the overall customer experience.
+
+**5. Target Different Age Groups**
+Develop personalised content recommendations and marketing strategies based on customer age groups.
+
+**6. Monitor Customer Behaviour**
+Regularly monitor active, cancelled and paused accounts to identify customer trends and potential retention opportunities.
+
+### 4. Conclusion
+
+This project demonstrates how data analysis can help businesses understand customer behaviour, identify trends and make informed decisions.
+
+By combining Excel, SQL, Python and Power BI, the project transforms raw customer data into meaningful business insights and actionable recommendations.
+
+### 5. Tools Used
+- Microsoft Excel – Data cleaning and preparation
+- SQL – Data querying and analysis
+- Python – Data analysis using Pandas and NumPy
+- Power BI – Interactive dashboard and visualisation
+
